@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import pandas as pd
 
-BASE_URL = "http://127.0.0.1:8000"
+BASE_URL ="https://user-authentication-api-n85d.onrender.com"
 
 st.title("User Management System")
 
